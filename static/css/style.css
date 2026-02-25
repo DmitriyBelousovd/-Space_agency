@@ -1,0 +1,317 @@
+/* Общие стили */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0D0F12;
+    color: #FFFFFF;
+}
+
+/* Шапка */
+.header {
+    background: #17191D;
+    height: 100px;
+}
+
+.navbar {
+    background: #17191D;
+    height: 100px;
+    padding: 0;
+}
+
+.navbar-brand img {
+    height: 64px;
+    width: 77px;
+}
+
+.menu-items {
+    display: flex;
+    gap: 45px;
+    margin: 0 auto;
+}
+
+.menu-link {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.menu-link:hover {
+    color: #FF342B;
+}
+
+.btn-login {
+    background: #FF342B;
+    border-radius: 4px;
+    padding: 12px 18px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btn-login:hover {
+    background: #ff1f15;
+    color: #FFFFFF;
+}
+
+/* Первый блок */
+.first-block {
+    padding: 90px 150px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 68px;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+}
+
+.lead {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0.02em;
+    color: #C3CDDD;
+}
+
+.main-image {
+    width: 100%;
+    height: 457px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.advantage-card {
+    background: transparent;
+    padding: 30px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.advantage-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.advantage-icon img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.advantage-card h3 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* Слайдер */
+.slider-section {
+    background: #1F242C;
+    padding: 90px 159px;
+}
+
+.slider-section h2 {
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+}
+
+.slider-for {
+    margin-bottom: 30px;
+}
+
+.slider-for-item {
+    height: 529px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.slider-for-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-nav-item {
+    height: 165px;
+    margin: 0 5px;
+    overflow: hidden;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.slider-nav-item.slick-current {
+    opacity: 1;
+    border: 2px solid #FFFFFF;
+}
+
+.slider-nav-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Fancybox кастомизация */
+.fancybox__container {
+    --fancybox-bg: rgba(13, 15, 18, 0.95);
+}
+
+.fancybox__nav {
+    --fancybox-nav-bg: #FF342B;
+    --fancybox-nav-hover-bg: #ff1f15;
+}
+
+/* Медиа-запросы для мобильной версии */
+@media (max-width: 768px) {
+    .header {
+        height: 80px;
+    }
+
+    .navbar-brand img {
+        height: 48px;
+        width: 57px;
+    }
+
+    .first-block {
+        padding: 45px 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    .lead {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .main-image {
+        height: 276px;
+    }
+
+    .advantage-card {
+        padding: 10px 0;
+        height: auto;
+        gap: 20px;
+    }
+
+    .advantage-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .advantage-card h3 {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .slider-section {
+        padding: 45px 20px;
+    }
+
+    .slider-section h2 {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    .slider-for-item {
+        height: 200px;
+    }
+
+    .slider-nav-item {
+        height: 80px;
+    }
+}
+
+/* Стили для стрелок слайдера */
+.slick-prev,
+.slick-next {
+    width: 48px;
+    height: 48px;
+    z-index: 10;
+    position: absolute;
+    top: 120%; /* Центрирование по вертикали */
+    transform: translateY(-50%); /* Смещение для точного центрирования */
+}
+
+.slick-prev {
+    left: -60px;
+}
+
+.slick-next {
+    right: -50px;
+}
+
+.slick-prev img,
+.slick-next img {
+    width: 48px;
+    height: 48px;
+    display: block;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    display: none; /* Отключаем стандартные стрелки */
+}
+
+/* Настройка позиционирования для контейнера слайдера */
+.slider-for {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.slider-for-item {
+    height: 529px;
+    overflow: hidden;
+    border-radius: 4px;
+    position: relative;
+}
+
+.slider-for-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Для мобильной версии */
+@media (max-width: 768px) {
+    .slick-prev {
+        left: 10px;
+    }
+
+    .slick-next {
+        right: 10px;
+    }
+
+    .slick-prev img,
+    .slick-next img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .slider-for-item {
+        height: 200px;
+    }
+}
